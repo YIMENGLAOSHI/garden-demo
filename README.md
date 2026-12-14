@@ -28,8 +28,8 @@
 | 主语言 | Markdown |
 | 提交 / 最近推送 | 8 次提交 / 2026-12-11 |
 | 当前状态 | 🟢 活跃 |
-| 根目录内容 | `LICENSE/` `NOTICE.md` `docs/` |
+| 根目录内容 | `LICENSE` `NOTICE.md` `docs/` |
 
-> 本仓公开的是**方法、模板与可核对记录**，不是既成结论。判定与数字以带锚点的 `docs/` / `ledger/` 记录为准；未经外部复核的主张一律默认 **Suspended**，编译或自检通过不等于语义正确。
+> 本仓公开的是**方法、模板与可核对记录**，不是既成结论。判定与数字以带锚点的 `docs/` 记录为准；未经外部复核的主张一律默认 **Suspended**，编译或自检通过不等于语义正确。
 
 **花园运营层**：[状态登记](https://github.com/yimeng2026/garden-registry) · [证据链（已归档→registry）](https://github.com/yimeng2026/garden-registry) · [自我审计（已归档→registry）](https://github.com/yimeng2026/garden-registry) · [总索引](https://github.com/yimeng2026/garden-index)

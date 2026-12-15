@@ -1,8 +1,23 @@
 name: ci
-on: [push]
+on: [push, pull_request]
 jobs:
   check:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: echo OK
+      - name: structure
+        run: |
+          test -f README.md
+          test -f docs/端到端演示.md
+          test -f NOTICE.md
+          test -f LICENSE
+          echo structure OK
+      - name: demo doc integrity
+        run: |
+          python3 - <<'PY'
+          text = open("docs/端到端演示.md", encoding="utf-8").read()
+          for step in ("## 第 1 步", "## 第 2 步", "## 第 6 步"):
+              assert step in text, "missing %s" % step
+          assert "```json" in text, "missing json example"
+          print("demo doc OK")
+          PY

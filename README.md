@@ -33,3 +33,25 @@
 > 本仓公开的是**方法、模板与可核对记录**，不是既成结论。判定与数字以带锚点的 `docs/` 记录为准；未经外部复核的主张一律默认 **Suspended**，编译或自检通过不等于语义正确。
 
 **花园运营层**：[状态登记](https://github.com/yimeng2026/garden-registry) · [证据链（已归档→registry）](https://github.com/yimeng2026/garden-registry) · [自我审计（已归档→registry）](https://github.com/yimeng2026/garden-registry) · [总索引](https://github.com/yimeng2026/garden-index)
+
+## 目录说明
+
+| 目录 | 用途 |
+|---|---|
+| `docs/` | 端到端演示：从预注册到五态判定的 6 步完整走查 |
+
+## 复现命令
+
+```bash
+# 演示文档结构自检（与 CI 一致）
+python3 - <<'PY'
+text = open("docs/端到端演示.md", encoding="utf-8").read()
+fence = chr(96) * 3  # 避免在 README 代码块里出现三反引号
+for step in ("## 第 1 步", "## 第 2 步", "## 第 6 步"):
+    assert step in text, "missing %s" % step
+assert fence + "json" in text, "missing json example"
+print("demo doc OK")
+PY
+```
+
+未在本机验证：无。

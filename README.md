@@ -2,7 +2,7 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Markdown` · 最近推送 2026-12-11 · 8 次提交 · **门户与治理**
+> **📌 仓库状态** · 🟢 活跃 · `Markdown` · 最近推送 2026-12-15 · 14 次提交 · **门户与治理**
 > 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
 
 > **场景**：G3 忆阻器线发现「用 HfO₂ 在 250 μS 限流下，器件可区分状态数 ≥ 8」。
@@ -25,14 +25,20 @@
 |---|---|
 | 一句话定位 | 端到端演示：一条完整主张从提出→预注册→实验→判 null→登记→元审计 |
 | 所属体系 | 门户与治理 |
-| 主语言 | Markdown |
-| 提交 / 最近推送 | 8 次提交 / 2026-12-11 |
+| 主语言 | Markdown（GitHub 语言统计未检出） |
+| 提交 / 最近推送 | 14 次提交 / 2026-12-15 |
 | 当前状态 | 🟢 活跃 |
-| 根目录内容 | `LICENSE` `NOTICE.md` `docs/` |
+| 根目录内容 | `LICENSE` `NOTICE.md` `SECURITY.md` `docs/` |
 
 > 本仓公开的是**方法、模板与可核对记录**，不是既成结论。判定与数字以带锚点的 `docs/` 记录为准；未经外部复核的主张一律默认 **Suspended**，编译或自检通过不等于语义正确。
 
 **花园运营层**：[状态登记](https://github.com/yimeng2026/garden-registry) · [证据链（已归档→registry）](https://github.com/yimeng2026/garden-registry) · [自我审计（已归档→registry）](https://github.com/yimeng2026/garden-registry) · [总索引](https://github.com/yimeng2026/garden-index)
+
+## 状态与许可
+
+- **状态**：🟢 活跃 —— GitHub `archived=false`，默认分支 `main`。上表「提交 / 最近推送」是 2026-12-15 的快照，之后每次提交都会改变它。
+- **许可**：双许可，以 [LICENSE](LICENSE) 为准 —— 文档与模板（README、`docs/` 等）**CC BY 4.0**；源代码、脚本与测试等代码内容 **MIT**（本仓当前没有代码文件）。GitHub 许可证识别结果为 Other（自定义双许可文本），不是单一 SPDX 许可证。
+- **归属与安全**：体系归属与署名见 [NOTICE.md](NOTICE.md)；漏洞请按 [SECURITY.md](SECURITY.md) 私下报告，不要开公开 issue。
 
 ## 目录说明
 
@@ -54,4 +60,4 @@ print("demo doc OK")
 PY
 ```
 
-未在本机验证：无。
+已在本机（Linux，Python 3.13）跑通，输出 `demo doc OK`。本仓只有一份演示文档，没有可执行代码；演示中的数字（6.3 < 8 等）是文档示例，不是本仓的实验结果。
